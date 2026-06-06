@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "407471768668",
+    "project_id": "edumate-d2aea",
+    "storage_bucket": "edumate-d2aea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407471768668:android:75740896090e1630771299",
+        "android_client_info": {
+          "package_name": "com.example.manahsara"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "407471768668-soig3rdrp63piicqvgmg6fal3tmukfqu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.manahsara",
+            "certificate_hash": "00daab20718c88fe9f525752b7d918bb1423256b"
+          }
+        },
+        {
+          "client_id": "407471768668-0d8gm7fjnlj8u8rdld0oqmucsp2rfnp8.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrCJTsHqWENAQSUBrJGOFnPmcAH5scsOk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "407471768668-0d8gm7fjnlj8u8rdld0oqmucsp2rfnp8.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "407471768668-c6lodk17bnhpi8g6bq52lfvgs1lrsemn.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.manahsara"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
